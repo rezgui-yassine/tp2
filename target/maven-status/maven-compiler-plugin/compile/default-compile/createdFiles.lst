@@ -1,0 +1,4 @@
+view\MainController.class
+view\MainApp.class
+model\Stats.class
+service\Simulator.class
